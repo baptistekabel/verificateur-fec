@@ -1,0 +1,6 @@
+JournalCode|JournalLib|EcritureNum|EcritureDate|CompteNum|CompteLib|CompAuxNum|CompAuxLib|PieceRef|PieceDate|EcritureLib|Debit|Credit|EcritureLet|DateLet|ValidDate|Montantdevise|Idevise
+VT|Ventes|1|20250110|411000|Clients|CL001||F1|20250110|Facture F1|1200.00|0,00|||20250112||
+VT|Ventes|1|20250110|706000|Prestations|||F1|20250110|Facture F1|0,00|1000,00|||20250112||
+AC|Achats|3|20250105|607000|Achats|||A7|20250105|Facture A7|300,00|0,00|||20250108||
+AC|Achats|3|20250105|401000|Fournisseurs|FO01|Fournisseur Fictif|A7|20250105|Facture A7|0,00|300,00|||20250108||
+BQ|Banque|4|20260115|512000|Banque|||R1|20260115|Remise|0|0,00|||20260116||

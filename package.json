@@ -1,0 +1,17 @@
+{
+  "name": "verificateur-fec",
+  "version": "1.0.0",
+  "description": "Vérificateur FEC gratuit et open source : contrôle la forme du fichier des écritures comptables (article A47 A-1 du LPF) avant un contrôle fiscal, comme Test Compta Demat. Node et navigateur, sans dépendance.",
+  "type": "module",
+  "main": "./src/verifier.js",
+  "exports": { ".": "./src/verifier.js" },
+  "bin": { "verificateur-fec": "./src/cli.js" },
+  "files": ["src", "exemples", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["fec", "fichier-des-ecritures-comptables", "test-compta-demat", "controle-fiscal", "comptabilite", "dgfip", "lpf", "a47a-1", "expert-comptable", "france", "accounting", "audit"],
+  "author": "Lebak (https://lebak.fr)",
+  "homepage": "https://lebak.fr/diagnostic-fec/",
+  "repository": { "type": "git", "url": "git+https://github.com/baptistekabel/verificateur-fec.git" },
+  "bugs": { "url": "https://github.com/baptistekabel/verificateur-fec/issues" },
+  "license": "MIT"
+}

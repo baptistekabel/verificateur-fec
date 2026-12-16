@@ -1,0 +1,8 @@
+JournalCode|JournalLib|EcritureNum|EcritureDate|CompteNum|CompteLib|CompAuxNum|CompAuxLib|PieceRef|PieceDate|EcritureLib|Debit|Credit|EcritureLet|DateLet|ValidDate|Montantdevise|Idevise
+AN|A-nouveaux|1|20250101|512000|Banque|||AN-2025|20250101|Reprise des soldes|5000,00|0,00|||20250105||
+AN|A-nouveaux|1|20250101|101000|Capital|||AN-2025|20250101|Reprise des soldes|0,00|5000,00|||20250105||
+VT|Ventes|2|20250110|411000|Clients|CL001|Atelier Fictif|F2025-001|20250110|Facture F2025-001|1200,00|0,00|A|20250203|20250112||
+VT|Ventes|2|20250110|706000|Prestations de services|||F2025-001|20250110|Facture F2025-001|0,00|1000,00|||20250112||
+VT|Ventes|2|20250110|445710|TVA collectée|||F2025-001|20250110|Facture F2025-001|0,00|200,00|||20250112||
+BQ|Banque|3|20250203|512000|Banque|||REL-02|20250203|Virement Atelier Fictif|1200,00|0,00|||20250204||
+BQ|Banque|3|20250203|411000|Clients|CL001|Atelier Fictif|REL-02|20250203|Virement Atelier Fictif|0,00|1200,00|A|20250203|20250204||
