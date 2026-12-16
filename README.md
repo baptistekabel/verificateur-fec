@@ -1,5 +1,7 @@
 # Vérificateur FEC : contrôlez votre fichier des écritures comptables
 
+<p align="center"><img src="docs/banniere.png" alt="Vérificateur FEC gratuit et open source : contrôle du fichier des écritures comptables (article A47 A-1 du LPF)" width="100%"></p>
+
 Vérificateur FEC gratuit et open source. Il relit votre **fichier des écritures comptables (FEC)** comme le ferait l'administration lors d'un contrôle fiscal : nom du fichier, 18 champs, dates, montants, équilibre de chaque écriture, numérotation continue et ordre de validation. Chaque anomalie cite la règle qu'elle enfreint : article A47 A-1 du Livre des procédures fiscales ou paragraphe du BOFiP BOI-CF-IOR-60-40-20.
 
 - **Rien n'est envoyé** : le fichier est lu sur votre machine, ou dans votre navigateur.
