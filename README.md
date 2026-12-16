@@ -99,6 +99,10 @@ Free, open-source checker for the French **FEC** (*fichier des écritures compta
 
 Un cas mal jugé ? Ouvrez une [issue](https://github.com/baptistekabel/verificateur-fec/issues) avec un extrait **anonymisé** du fichier (montants et libellés fictifs) et la règle concernée.
 
+## Voir aussi
+
+[verificateur-facturx](https://github.com/baptistekabel/verificateur-facturx) : le même principe pour les factures électroniques Factur-X (extraction du XML, règles EN 16931).
+
 ## Licence
 
 MIT. Fait par [Lebak, la compta qui a du métier](https://lebak.fr) : comptabilité en ligne pour les TPE, les indépendants et les cabinets.
