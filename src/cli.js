@@ -19,7 +19,7 @@ Usage : verificateur-fec <fichier> [autres fichiers] [--json]
   --json   résultat complet au format JSON
 
 Le fichier est lu sur votre machine : rien n'est envoyé.
-Version en ligne, sans installation : https://lebak.fr/diagnostic-fec/`);
+Version en ligne, sans installation : https://lebak.fr/verificateur-fec/`);
   process.exit(fichiers.length ? 0 : 2);
 }
 

@@ -8,7 +8,7 @@ Vérificateur FEC gratuit et open source. Il relit votre **fichier des écriture
 - **Aucune dépendance**, même code pour Node.js et le navigateur.
 - **Rapide** : 300 000 lignes en moins d'une seconde.
 
-> Fait par [Lebak, la compta qui a du métier](https://lebak.fr). Pour voir ce que contient votre FEC (chiffre d'affaires, délais de paiement, points qu'un contrôleur relèverait), essayez le [diagnostic FEC gratuit en ligne](https://lebak.fr/diagnostic-fec/).
+> Fait par [Lebak, la compta qui a du métier](https://lebak.fr). **Sans rien installer** : [vérifiez votre FEC en ligne](https://lebak.fr/verificateur-fec/), dans votre navigateur. Pour voir ce que contient votre FEC (chiffre d'affaires, délais de paiement, points qu'un contrôleur relèverait), essayez le [diagnostic FEC gratuit](https://lebak.fr/diagnostic-fec/).
 
 ## Vérifier un FEC en une commande
 

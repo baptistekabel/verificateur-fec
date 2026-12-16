@@ -10,7 +10,7 @@
   "engines": { "node": ">=18" },
   "keywords": ["fec", "fichier-des-ecritures-comptables", "test-compta-demat", "controle-fiscal", "comptabilite", "dgfip", "lpf", "a47a-1", "expert-comptable", "france", "accounting", "audit"],
   "author": "Lebak (https://lebak.fr)",
-  "homepage": "https://lebak.fr/diagnostic-fec/",
+  "homepage": "https://lebak.fr/verificateur-fec/",
   "repository": { "type": "git", "url": "git+https://github.com/baptistekabel/verificateur-fec.git" },
   "bugs": { "url": "https://github.com/baptistekabel/verificateur-fec/issues" },
   "license": "MIT"
